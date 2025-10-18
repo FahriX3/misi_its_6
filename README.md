@@ -1,2 +1,3 @@
-Tugas Hari ke 4
+Tugas Hari ke 6
+
 
